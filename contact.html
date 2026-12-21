@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | 10th Capital Investments</title>
+  <meta name="description" content="Contact 10th Capital Investments in Accra.">
+  <meta name="theme-color" content="#024A30">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | 10th Capital Investments">
+  <meta property="og:description" content="SEC-licensed asset manager behind Bamboo, Plus and Aspire REIT.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:url" content="https://10thcapital.investments/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page--plain">
+
+  <!-- ============ TOP BAR (same on every page) ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="10th Capital home">
+        <img class="logo--white" src="assets/logo-white.png" alt="10th Capital Investments" width="188" height="34">
+        <img class="logo--green" src="assets/logo-green.png" alt="" width="188" height="34">
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a href="products.html" class="btn btn--accent nav__cta">Get the app</a>
+      <button class="nav__menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu" hidden>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehead">
+      <div class="wrap">
+        <span class="label">Contact</span>
+        <h1 class="pagehead__title" data-words>Get in touch</h1>
+        <p class="pagehead__sub reveal">Questions about 10th Capital? Send us a message. For help with an app account, contact Bamboo or Plus directly in the app.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="wrap contact__grid">
+        <!-- The form needs a service to deliver messages, e.g. Formspree: replace YOUR_FORM_ID -->
+        <form class="form reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <label>Name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          <label><span>Phone <span class="opt">(optional)</span></span><input type="tel" name="phone" autocomplete="tel"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn--dark" type="submit">Send message</button>
+        </form>
+        <div class="contact__info reveal">
+          <div><span class="label">Email</span><a class="lead" href="mailto:info@10thcapital.investments">info@10thcapital.investments</a></div>
+          <div><span class="label">Phone</span><a class="lead" href="tel:+233209104369">+233 20 910 4369</a></div>
+          <div><span class="label">Office</span><p class="lead">Y21B Agostinho Neto Road,<br>Airport Residential, Accra</p>
+            <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Y21B+Agostinho+Neto+Road+Airport+Residential+Accra" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (same on every page) ============ -->
+  <footer class="footer">
+    <div class="wrap footer__top">
+      <div class="footer__brand">
+        <img src="assets/logo-white.png" alt="10th Capital Investments" width="166" height="30">
+        <div class="footer__sec">
+          <span class="footer__seal"><img src="assets/sec-seal.png" alt="Securities and Exchange Commission, Ghana seal"></span>
+          <p>Licensed and regulated by the Securities and Exchange Commission, Ghana</p>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <address class="footer__contact">
+        <a href="mailto:info@10thcapital.investments">info@10thcapital.investments</a>
+        <a href="tel:+233209104369">+233 20 910 4369</a>
+        <span>Y21B Agostinho Neto Road, Airport Residential, Accra</span>
+      </address>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>Investments carry risk. The value of your investment can go down as well as up.</p>
+      <p>&copy; <span class="year">2026</span> 10th Capital Investments</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
