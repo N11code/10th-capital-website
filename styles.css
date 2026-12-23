@@ -250,6 +250,19 @@ figure { margin: 0; }
 .faq__item p { padding: 0 60px 24px 0; font-size: 15px; line-height: 1.75; color: #3E4742; }
 .faq__item a, .pagehead__sub a { color: var(--green); font-weight: 600; }
 
+
+/* ---------- About: philosophy and commitment ---------- */
+.pillars { padding: 24px 0 120px; }
+.pillars__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 5vw, 80px); }
+.pillar { display: flex; flex-direction: column; gap: 16px; padding-top: 28px; border-top: 1px solid var(--ink); }
+.pillar__title { font-family: var(--serif); font-size: clamp(26px, 2.6vw, 36px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.pillar p { font-size: 15px; line-height: 1.75; color: #3E4742; max-width: 52ch; }
+@media (max-width: 860px) {
+  .pillars { padding: 8px 0 64px; }
+  .pillars__grid { grid-template-columns: 1fr; gap: 40px; }
+  .pillar .cap-icon { width: 44px; height: 44px; }
+}
+
 /* ---------- Scroll reveal ---------- */
 .reveal { opacity: 0; transform: translateY(36px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
 .reveal.is-in { opacity: 1; transform: none; }
