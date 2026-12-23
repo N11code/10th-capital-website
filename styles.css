@@ -357,3 +357,7 @@ figure { margin: 0; }
   .reveal { opacity: 1; transform: none; }
   .word > span { transform: none !important; }
 }
+
+/* Northult Ghana credit in the footer */
+.footer__credit a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.footer__credit a:hover { color: var(--accent); }
